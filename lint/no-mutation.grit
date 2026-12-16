@@ -1,0 +1,6 @@
+language js
+
+`$target.$method($arguments)` as $call where {
+  $method <: or { `push`, `pop`, `shift`, `unshift`, `splice`, `sort`, `reverse`, `fill`, `copyWithin`, `set`, `add`, `delete`, `clear` },
+  register_diagnostic(span=$call, message="Build a new value instead of changing this one (toSorted, toReversed, with, spread, new Map).", severity="error")
+}

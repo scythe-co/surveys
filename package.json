@@ -1,0 +1,16 @@
+{
+  "name": "surveys",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "pnpm -r typecheck && prettier --check \"**/*.{ts,tsx}\" && biome check && knip",
+    "format": "prettier --write \"**/*.{ts,tsx}\" && biome check --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "knip": "^6.55.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,131 @@
+biome:
+  cherry_grove: { colour: "#f0a8c8" }
+  pale_garden: { colour: "#b9bcb3" }
+  mushroom_fields: { colour: "#8f7397" }
+  deep_dark: { colour: "#1d3a44", realm: cave }
+  lush_caves: { colour: "#6fa83a", realm: cave }
+  dripstone_caves: { colour: "#9a7b62", realm: cave }
+  sulfur_caves: { colour: "#d6c93c", realm: cave }
+  the_void: { colour: "#2a2a32" }
+  crimson_forest: { colour: "#9e2b2b" }
+  warped_forest: { colour: "#1f8a8a" }
+  soul_sand_valley: { colour: "#5b4636" }
+  basalt_deltas: { colour: "#56545a" }
+  nether_wastes: { colour: "#7a2e2e" }
+  the_end: { colour: "#dbdba0" }
+  end_barrens: { colour: "#cfcf94" }
+  end_highlands: { colour: "#e2e2a8" }
+  end_midlands: { colour: "#d6d69c" }
+  small_end_islands: { colour: "#c9c98e" }
+  badlands: { colour: "#90814d" }
+  bamboo_jungle: { colour: "#59c93c", original: jungle }
+  beach: { colour: "#91bd59" }
+  birch_forest: { colour: "#88bb67" }
+  cold_ocean: { colour: "#3d57d6", original: ocean }
+  dappled_forest: { colour: "#df6827" }
+  dark_forest: { colour: "#507a32" }
+  deep_cold_ocean: { colour: "#3d57d6" }
+  deep_frozen_ocean: { colour: "#3938c9" }
+  deep_lukewarm_ocean: { colour: "#45adf2" }
+  deep_ocean: { colour: "#3f76e4", original: ocean }
+  desert: { colour: "#bfb755", village: true }
+  eroded_badlands: { colour: "#90814d", original: badlands }
+  flower_forest: { colour: "#79c05a", original: forest }
+  forest: { colour: "#79c05a" }
+  frozen_ocean: { colour: "#3938c9", original: ocean }
+  frozen_peaks: { colour: "#80b497" }
+  frozen_river: { colour: "#3938c9", original: river }
+  grove: { colour: "#80b497" }
+  ice_spikes: { colour: "#80b497" }
+  jagged_peaks: { colour: "#80b497" }
+  jungle: { colour: "#59c93c" }
+  lukewarm_ocean: { colour: "#45adf2", original: ocean }
+  mangrove_swamp: { colour: "#6a7039", original: swamp }
+  meadow: { colour: "#83bb6d", village: true }
+  ocean: { colour: "#3f76e4" }
+  old_growth_birch_forest: { colour: "#88bb67", original: birch_forest }
+  old_growth_pine_taiga: { colour: "#86b87f", original: taiga }
+  old_growth_spruce_taiga: { colour: "#86b783", original: taiga }
+  plains: { colour: "#91bd59", village: true }
+  river: { colour: "#3f76e4" }
+  savanna: { colour: "#bfb755", village: true }
+  savanna_plateau: { colour: "#bfb755", original: savanna }
+  snowy_beach: { colour: "#83b593", original: beach }
+  snowy_plains: { colour: "#80b497", original: plains, village: true }
+  snowy_slopes: { colour: "#80b497" }
+  snowy_taiga: { colour: "#80b497", original: taiga }
+  sparse_jungle: { colour: "#64c73f", original: jungle }
+  stony_peaks: { colour: "#9abe4b" }
+  stony_shore: { colour: "#8ab689" }
+  sunflower_plains: { colour: "#91bd59", original: plains }
+  swamp: { colour: "#6a7039" }
+  taiga: { colour: "#86b783", village: true }
+  warm_ocean: { colour: "#43d5ee", original: ocean }
+  windswept_forest: { colour: "#8ab689", original: forest }
+  windswept_gravelly_hills: { colour: "#8ab689", original: windswept_hills }
+  windswept_hills: { colour: "#8ab689" }
+  windswept_savanna: { colour: "#bfb755", original: savanna }
+  wooded_badlands: { colour: "#90814d", original: badlands }
+place:
+  end: { label: The End, colour: "#dbdba0" }
+  nether: { label: The Nether, colour: "#9e2b2b" }
+  oceans: { colour: "#3f76e4" }
+realm:
+  end: { label: The End, colour: "#b5b54a" }
+  nether: { label: The Nether, colour: "#9e2b2b" }
+  cave: { label: Caves, colour: "#7a6a5a" }
+  ocean: { label: Oceans, colour: "#3f76e4" }
+  overworld: { colour: "#5fa83a" }
+  sky: { colour: "#43b5d9" }
+  dimension: { label: New dimension, colour: "#9147ff" }
+request:
+  grow: { label: Add / More, colour: "#21a655" }
+  change: { label: Change, colour: "#2563eb" }
+  reduce: { label: Remove / Less, colour: "#f59e0b" }
+  keep: { label: Keep, colour: "#9147ff" }
+  dislike: { label: Dislike, colour: "#dc2626" }
+aspect:
+  general:update: { label: Update / Rework }
+  general:life: { label: Life }
+  general:variety: { label: Variety }
+  general:detail: { label: More content }
+concept:
+  end_biome: { label: End biome }
+  cave_biome: { label: Cave biome }
+  ocean: { label: Ocean biome }
+  fantasy: { label: Fantasy }
+  colourful_wood_forest: { label: Coloured wood }
+  purple_wood_forest: { label: Purple wood }
+  green_wood_forest: { label: Green wood }
+  deep_ocean_abyss: { label: Deep ocean }
+  nether_biome: { label: Nether biome }
+  biome_villages: { label: Biome villages }
+  prefers_rework: { label: Rework }
+  tide_pools: { label: Tide pools }
+mentions:
+  mobs:
+    bug: { label: Insect }
+    lizard: { label: Reptile }
+    cow: { label: Cow / Mooshroom }
+    meerkat: { vote: "2018" }
+    ostrich: { vote: "2018" }
+    termite: { vote: "2018" }
+    vulture: { vote: "2019" }
+    iceologer: { vote: "2020" }
+    moobloom: { vote: "2020" }
+    glare: { vote: "2021" }
+    rascal: { vote: "2022" }
+    tuff_golem: { vote: "2022" }
+    crab: { vote: "2023" }
+    penguin: { vote: "2023" }
+  trees: {}
+  wood:
+    green: { colour: "#3f9a3f" }
+    purple: { colour: "#8a4fd0" }
+    black: { colour: "#222222" }
+    blue: { colour: "#3b78d8" }
+  promises:
+    oasis: { label: Oasis (2018) }
+    palm_tree: { label: Palm trees (2018) }
+    baobab: { label: Baobabs (2018) }
+    tumbleweed: { label: Tumbleweeds (2019) }

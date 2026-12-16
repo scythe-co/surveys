@@ -1,0 +1,6 @@
+language js
+
+or { TsAsExpression(), TsTypeAssertionExpression() } as $cast where {
+  $cast <: not r"[\s\S]*as\s+const",
+  register_diagnostic(span=$cast, message="Narrow with a type guard or a typed helper instead of an as cast.", severity="error")
+}

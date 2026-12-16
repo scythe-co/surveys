@@ -1,0 +1,9 @@
+intent:
+  add: [new, adding, added, addition, introduce]
+  more: [bigger, larger, higher, taller, deeper, increase, expand, extra, common, often, frequent, plenty, less rare]
+  less: [nerf, nerfed, nerfing, fewer, smaller, reduce, lower, shorter, rarer, too many, too much, too common, too big, too large, not as, way too]
+  remove: [delete, get rid, erase, removed, removal, should not exist, take out, no more]
+  change: [rename, renamed, name back, call it, called mesa, back to mesa, update, updated, rework, revamp, overhaul, better, improve, fix, rebalance, smoother, different, should be, replace, instead, less boring, less annoying, less ugly, less empty, less barren, less monotonous, less repetitive, less plain, less lifeless, less depressing, less desolate, less difficult, less dangerous, less deadly, less obvious, less hassle, less stress, less headache]
+  keep: [stay the same, do not change, perfect, fine as, good as, leave it, as they are, still feel, keep the]
+  dislike: [hate, dislike, horrible, terrible, worst, cannot stand]
+intent_groups: {add: grow, more: grow, change: change, less: reduce, remove: reduce, keep: keep, dislike: dislike}

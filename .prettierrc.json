@@ -1,0 +1,10 @@
+{
+  "printWidth": 100,
+  "plugins": [
+    "prettier-plugin-tailwindcss"
+  ],
+  "tailwindStylesheet": "./ui/src/theme/theme.css",
+  "tailwindFunctions": [
+    "tw"
+  ]
+}

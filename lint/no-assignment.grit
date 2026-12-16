@@ -1,0 +1,5 @@
+language js
+
+JsAssignmentExpression() as $assignment where {
+  register_diagnostic(span=$assignment, message="Don't reassign or set properties; return a new value.", severity="error")
+}

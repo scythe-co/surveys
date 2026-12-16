@@ -1,0 +1,40 @@
+[project]
+name = "surveys"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.11"
+dependencies = [
+    "msgspec>=0.23.0",
+    "pandas>=2.2",
+    "pyyaml>=6.0.3",
+    "snowballstemmer>=3.1.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["etl", "biome"]
+exclude = ["**/node_modules", "**/outputs", "**/inputs", "**/dist"]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.40.2",
+    "pandas-stubs>=3.1.2.261202",
+    "ruff>=0.11",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "ANN", "SIM", "RET", "PTH", "C4", "N", "RUF", "PIE", "PERF", "PLW2901", "PLR0124", "TRY004", "FBT001", "ERA", "FURB", "ARG", "TID"]
+ignore = ["SIM905", "ANN401"]
+
+[tool.basedpyright]
+include = ["etl", "biome"]
+exclude = ["**/node_modules", "**/__pycache__"]
+typeCheckingMode = "strict"
+reportUnreachable = "error"

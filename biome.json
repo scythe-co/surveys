@@ -1,0 +1,91 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": {
+    "includes": ["ui/src/**", "biome/explorer/app/**", "biome/explorer/*.ts"]
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "linter": {
+    "domains": {
+      "react": "recommended"
+    },
+    "rules": {
+      "preset": "recommended",
+      "suspicious": {
+        "noExplicitAny": "error",
+        "noShadow": "error"
+      },
+      "style": {
+        "noNonNullAssertion": "error",
+        "useConst": "error",
+        "useImportType": "error",
+        "noDescendingSpecificity": "off",
+        "noParameterAssign": "error",
+        "noRestrictedImports": {
+          "level": "error",
+          "options": {
+            "patterns": [
+              {
+                "group": ["../**"],
+                "message": "Import from another folder with @/ instead of ../."
+              }
+            ]
+          }
+        },
+        "noNestedTernary": "error",
+        "noIncrementDecrement": "error"
+      },
+      "correctness": {
+        "noUnusedImports": "error",
+        "noUnusedVariables": "error"
+      },
+      "complexity": {
+        "noImportantStyles": "off",
+        "useLiteralKeys": "off"
+      },
+      "performance": {
+        "noAccumulatingSpread": "error",
+        "noDelete": "error"
+      }
+    }
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "overrides": [
+    {
+      "includes": [
+        "ui/src/**",
+        "biome/explorer/app/**",
+        "!ui/src/shell/**",
+        "!biome/explorer/app/shell.tsx"
+      ],
+      "plugins": [
+        "./lint/no-let.grit",
+        "./lint/no-loop.grit",
+        "./lint/no-mutation.grit",
+        "./lint/no-object-mutation.grit",
+        "./lint/no-optional-mutation.grit",
+        "./lint/no-assignment.grit",
+        "./lint/no-cast.grit"
+      ]
+    }
+  ]
+}

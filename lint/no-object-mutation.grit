@@ -1,0 +1,5 @@
+language js
+
+or { `Object.assign($...)`, `Object.defineProperty($...)`, `Object.defineProperties($...)` } as $call where {
+  register_diagnostic(span=$call, message="Build a new object with spread instead of changing this one.", severity="error")
+}

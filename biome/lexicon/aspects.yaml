@@ -1,0 +1,21 @@
+aspect:
+  vegetation: [tree, flower, plant, foliage, flora, grass, leaf, leaves, bush, shrub, shrubbery, vine, moss, mushroom, cactus, cacti, crop, seed, fern, petal, wildflower, botanical, lily pad, lilypad, sapling, berry, fruit, sunflower, tulip, reed, kelp, seagrass, algae, lichen, leaf litter, greenery, succulent, root, eyeblossom]
+  mobs: [mob, monster, hostile, passive mob, neutral mob, pet, tameable, boss, wildlife, fauna]
+  structures: [town, city, bridge, path, pathway, point of interest, lore]
+  terrain: [traverse, traversal, navigate, navigation, navigable, walk through, travel through, get through, terrain, mountain, peak, hill, cliff, height, elevation, flat, flatter, flatland, steep, rock, rocky, boulder, arch, dune, oasis, valley, canyon, slope, landscape, ground, pitfall, glacier]
+  caves: [cave, cavern, underground, hole, crack, cave entrance, ravine]
+  water: [water, deeper, depth of the ocean, coral, reef, waterfall, stream, flow, sea life]
+  blocks: [block, texture, colour of wood, wood variant, dirt, sand, stone]
+  atmosphere: [atmosphere, ambience, ambient, sound, music, noise, fog, sky, cloud, weather, rain, colour, color, particle, season, mood, vibe, aesthetic, pretty, beautiful, view, scenery, night, lighting, animation, ugly, gloomy, cozy]
+  generation: [rare, rarer, common, frequency, spawn, transition, border, blend, generation, generate, spacing, distribution, sub biome, chunk, continent, world gen, variant of biome]
+  size: [bigger, larger, smaller, huge, tiny, massive, small, big]
+  loot: [loot, treasure, chest, ore, reward, item, resource, gold, diamond, gem, gemstone, archaeology, sherd, trim, emerald]
+
+measure:
+  distance: [number blocks, number block, thousands of blocks, hundreds of blocks, millions of blocks, few blocks, couple blocks, blocks wide, blocks tall, blocks deep, blocks long, blocks high, blocks away, blocks taller, blocks straight, block tall, block wide, block deep, block high]
+
+general:
+  update: [updated, revamp, overhaul, rework, rehaul, improve, improvement]
+  variety: [variation, diversity, diverse, varied]
+  life: [alive, immersion, immersive, boring, bland]
+  detail: [depth, stuff, something to do]

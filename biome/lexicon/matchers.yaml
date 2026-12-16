@@ -1,0 +1,35 @@
+biome:
+  lexicons: [biomes]
+  labels: {biome: "{}", family: "{}", ignore: null}
+aspect:
+  lexicons: [aspects, entities, biomes]
+  labels: {biome: null, measure: null, aspect: "{}", general: "general:{}", mob: mobs, structure: structures, block: blocks}
+intent:
+  lexicons: [intents]
+  labels: {intent: "{}"}
+creature:
+  lexicons: [entities]
+  labels: {mob: "{}"}
+structure:
+  lexicons: [entities]
+  labels: {structure: "{}"}
+  exact: true
+concept:
+  lexicons: [concepts]
+  labels: {concept: "{}"}
+mobs:
+  lexicons: [entities, mentions]
+  labels: {mob: "{}", species: "{}", not_mob: null}
+  exact: true
+trees:
+  lexicons: [mentions]
+  labels: {tree: "{}"}
+  exact: true
+wood:
+  lexicons: [mentions]
+  labels: {wood: "{}", other_wood: null}
+  exact: true
+promises:
+  lexicons: [mentions]
+  labels: {promise: "{}", not_promise: null}
+  exact: true

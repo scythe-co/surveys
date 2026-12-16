@@ -1,0 +1,7 @@
+.venv
+**/data/outputs/
+__pycache__
+.ruff_cache
+node_modules/
+biome/explorer/dist/
+biome/explorer/public/data/

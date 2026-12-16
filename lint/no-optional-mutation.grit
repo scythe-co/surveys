@@ -1,0 +1,19 @@
+language js
+
+or {
+  `$target?.push($...)`,
+  `$target?.pop($...)`,
+  `$target?.shift($...)`,
+  `$target?.unshift($...)`,
+  `$target?.splice($...)`,
+  `$target?.sort($...)`,
+  `$target?.reverse($...)`,
+  `$target?.fill($...)`,
+  `$target?.copyWithin($...)`,
+  `$target?.set($...)`,
+  `$target?.add($...)`,
+  `$target?.delete($...)`,
+  `$target?.clear($...)`
+} as $call where {
+  register_diagnostic(span=$call, message="Build a new value instead of changing this one (toSorted, toReversed, with, spread, new Map).", severity="error")
+}

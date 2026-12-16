@@ -1,0 +1,123 @@
+concept:
+  end_biome: [end, end update, end dimension, the end biome, ender biome, endbioms, end bioms, outer end]
+  end_forest: [end tree, end trees, end wood, endwood, end forrest, forest in the end, forests in the end, end woods, chorus forest, chorus tree]
+  end_oasis: []
+  end_caves: [end cave]
+  nether_biome: [nether, the nether, nether update]
+  nether_caves: [nether cave]
+  volcano: [volcanic, vulcano, volcanoe, volcanic island, volcanic islands, volcanic biome, volcanic mountain, lava biome, magma biome]
+  volcanic_caves: [volcanic depths, lava caves, magma caves]
+  crystal_caves: [crystal cave, crystal cavern, crystal caverns, gem caves, gemstone caves, geode biome, amethyst caves, crystal]
+  ice_caves: [ice cave, icy cave, icy caves, frozen cave, frozen caves, glacier cave, snow caves, snowy caves]
+  mushroom_caves: [mushroom cave, fungal caves, fungus caves, mushroom underground]
+  luminous_caves: [glowing caves, bioluminescent caves, glow caves, luminous cave]
+  cave_biome: [cave, caves, cave biome, cave biomes, underground biome, underground]
+  coral_caves: [coral cave, underwater caves, underwater cave]
+  deep_ocean_abyss: [deep ocean, deeper ocean, deep sea, ocean trench, trench, trenches, abyss, abyssal, abyssal ocean, deep oceans, deeper oceans]
+  ocean: [ocean biome, oceans, sea, water biome]
+  coral_reef: [coral reef, coral biome, reef]
+  dead_coral_reef: [dead coral, bleached coral]
+  tropical_islands: [tropical island, island, islands, archipelago, island cluster, small islands, tiny islands]
+  tropical_beach: [palm tree, palm trees, palm beach, tropical beach, tropical, palms, coconut]
+  floating_islands: [floating island, sky island, skyland, sky biome, flying islands, floating mountains]
+  cloud_biome: [clouds biome, cloud islands]
+  aether: []
+  redwood_forest: [redwood, redwoods, red wood, red wood forest, sequoia, giant sequoia, giant trees, giant tree forest, big trees, huge trees, massive trees]
+  pine_forest: [pine, pine trees, pine forest]
+  australian_outback: [australian, australia, aussie, outback, gum tree, gum trees]
+  valley: [valleys, rocky valley]
+  moorland: [moor, moors, heath, heathland]
+  city: [cities, ruined city, ruin city, ancient civilisation, ancient civilization]
+  enchanted_forest: [enchanted, magical forest, magic forest, mystical forest, fairy forest, fantasy forest, mystic grove]
+  fantasy: [magical, magic, mystical, fairy, whimsical, fantastical, supernatural, mythical]
+  jacaranda_forest: [jacaranda]
+  wisteria_forest: [wisteria]
+  willow_forest: [willow, willow trees, willow tree]
+  maple_forest: [maple, maple trees]
+  purple_wood_forest: [purple wood, purple trees, purple tree, purple leaves, purple forest]
+  green_wood_forest: [green wood, green trees, green tree, sage green wood]
+  colourful_wood_forest: [blue wood, black wood, yellow wood, colourful wood, colorful wood, coloured wood, colored wood, new wood, new wood type, new wood types, wood colour, wood color, colours of wood, colors of wood, coloured trees, colored trees, colourful trees, colorful trees, blue trees, blue leaves, black trees, yellow trees, red trees, pink wood, white wood, orange wood]
+  rainbow_eucalyptus_forest: [rainbow eucalyptus, eucalyptus]
+  rainforest: [rain forest, jungle rainforest, tropical rainforest]
+  temperate_rainforest: [temperate rain forest, pacific northwest, pnw]
+  dense_forest: [thick forest, overgrown forest, dense forest]
+  mixed_forest: [mixed trees]
+  dead_forest: [dead trees, dead tree, dead woods]
+  burnt_forest: [burned forest, charred forest, burnt trees, ash forest]
+  old_growth_forest: [old growth, old growth oak, ancient forest]
+  autumn_forest: [autumn, fall forest]
+  mountain_forest: [alpine forest]
+  orchard: [fruit trees, fruit tree, orchards]
+  flower_field: [flower fields, flower biome, flower plains, wildflower field, tulip fields, meadow of flowers, floral meadow, clover, clover fields, daisy, daisy fields]
+  lavender_fields: [lavender, lavender field]
+  flower_island: [moobloom island, flower islands]
+  oasis: [desert oasis, oases, oasises]
+  dunes: [dune, sand dunes, desert dunes]
+  lush_desert: [lush deserts, wooded desert, desert with trees]
+  black_sand_beach: [black sand]
+  tide_pools: [tide pool, rock pool, rock pools, rocky coast, rocky beach, rocky beaches, rocky shore]
+  horror_forest: [scary forest, creepy forest, spooky forest, haunted forest, evil forest, black forest]
+  extreme_mountains: [tall mountains, taller mountains, huge mountains, big mountains, giant mountains, high mountains, mountain range, mountain ranges]
+  yellow_birch_forest: [yellow birch, birch concept, concept art, tall birch, shelf mushroom, shelf mushrooms]
+  biome_villages: [village, villages, village variant, village variants, new villages]
+  farmland: [farm land, wheat field, wheat fields, crop field, crop fields, farm biome]
+  prefers_rework: [existing ones, existing biomes, update existing, current biomes, old biomes, rather update, instead of new]
+  mushroom_variant: [mushroom island, mooshroom island, mushroom fields, mushroom biome]
+  mushroom_forest: [giant mushroom forest, giant mushrooms]
+  wetlands: [marsh, marshes, marshland, marshlands, bog, bayou, salt marsh, fen, floodplain, flooded forest]
+  salt_flats: [salt flat, salt desert, salt lake]
+  dead_sea: []
+  lakes: [lake, lake biome, inland lake, freshwater]
+  river: [rivers, river rapids, rapids]
+  waterfall_cliffs: [waterfall, waterfalls]
+  coastal_cliffs: [cliff, cliffs, sea cliffs, white cliffs]
+  fjords: [fjord]
+  canyon: [canyons, gorge, ravine biome]
+  karst_towers: [karst, zhangjiajie, rock spires]
+  stone_forest: [stone needle]
+  tepui: [tepuis]
+  glacier: [ice sheet, antarctica, arctic, polar]
+  tundra: []
+  prairie: [grassland, grasslands, steppe, savannah plains]
+  hilly_plains: [rolling hills, hilly plains, highlands]
+  mediterranean: [mediterranean coast]
+  high_desert: [red desert, rocky desert]
+  hot_springs: [hot spring, geyser, geysers, yellowstone]
+  wasteland: [wastelands, barren land, corrupted, corruption, corrupted land]
+  deep_dark_dimension: [deep dark dimension, sculk dimension, deep dark portal, ancient city portal]
+  new_dimension: [new dimension, another dimension, dimension]
+  moon: [moon biome, lunar]
+  farlands: [far lands]
+  sulfur_biome: [sulfur, sulphur, surface sulfur]
+
+realm:
+  end_biome: end
+  end_forest: end
+  end_oasis: end
+  end_caves: end
+  nether_biome: nether
+  nether_caves: nether
+  volcanic_caves: cave
+  crystal_caves: cave
+  ice_caves: cave
+  mushroom_caves: cave
+  luminous_caves: cave
+  cave_biome: cave
+  coral_caves: ocean
+  deep_ocean_abyss: ocean
+  ocean: ocean
+  coral_reef: ocean
+  dead_coral_reef: ocean
+  tropical_islands: ocean
+  floating_islands: sky
+  cloud_biome: sky
+  aether: dimension
+  deep_dark_dimension: dimension
+  new_dimension: dimension
+  moon: dimension
+
+generic:
+  cave_biome: cave
+  ocean: ocean
+  end_biome: end
+  nether_biome: nether

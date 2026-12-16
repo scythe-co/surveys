@@ -1,0 +1,6 @@
+language js
+
+JsVariableDeclaration() as $declaration where {
+  $declaration <: r"let\s[\s\S]*",
+  register_diagnostic(span=$declaration, message="Use const and derive the value instead of reassigning it.", severity="error")
+}

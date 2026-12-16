@@ -1,0 +1,11 @@
+language js
+
+or {
+  JsForOfStatement(),
+  JsForInStatement(),
+  JsForStatement(),
+  JsWhileStatement(),
+  JsDoWhileStatement()
+} as $loop where {
+  register_diagnostic(span=$loop, message="Use map, filter, flatMap, reduce or a d3-array helper instead of a loop.", severity="error")
+}
