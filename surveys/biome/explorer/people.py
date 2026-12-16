@@ -1,6 +1,7 @@
 from collections.abc import Mapping
 
-from biome.explorer.frames import (
+from etl.load import convert
+from surveys.biome.explorer.frames import (
     blanks,
     by_person,
     column,
@@ -14,10 +15,9 @@ from biome.explorer.frames import (
     terms,
     village_requests,
 )
-from biome.explorer.places import place_of_biome
-from biome.explorer.shapes import Idea, Person, Summary
-from biome.pipeline.survey import change_ideas
-from etl.load import convert
+from surveys.biome.explorer.places import place_of_biome
+from surveys.biome.explorer.shapes import Idea, Person, Summary
+from surveys.biome.pipeline.survey import change_ideas
 
 
 def summarize(

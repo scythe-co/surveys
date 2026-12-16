@@ -3,23 +3,23 @@ import { resolve } from "node:path";
 import tailwindcss from "@tailwindcss/vite";
 import { defineConfig, type Plugin } from "vite";
 
-const ROOT = resolve(import.meta.dirname, "../..");
+const SURVEY = resolve(import.meta.dirname, "..");
 const INPUTS = [
   ...["export", "frames", "people", "places", "shapes", "vocab"].map((name) =>
     resolve(import.meta.dirname, `${name}.py`),
   ),
   resolve(import.meta.dirname, "labels.yaml"),
-  resolve(ROOT, "biome/paths.py"),
-  resolve(ROOT, "biome/schema.py"),
-  resolve(ROOT, "biome/pipeline/survey.py"),
-  resolve(ROOT, "biome/lexicon"),
-  resolve(ROOT, "biome/data/outputs"),
+  resolve(SURVEY, "paths.py"),
+  resolve(SURVEY, "schema.py"),
+  resolve(SURVEY, "pipeline/survey.py"),
+  resolve(SURVEY, "lexicon"),
+  resolve(SURVEY, "data/outputs"),
 ];
 
 function surveyData(): Plugin {
   const exportData = () =>
-    execFileSync("uv", ["run", "python", "-m", "biome.explorer.export"], {
-      cwd: ROOT,
+    execFileSync("uv", ["run", "python", "-m", "surveys.biome.explorer.export"], {
+      cwd: import.meta.dirname,
       stdio: "inherit",
     });
   return {
@@ -43,6 +43,7 @@ function surveyData(): Plugin {
 }
 
 export default defineConfig({
+  base: "./",
   plugins: [tailwindcss(), surveyData()],
   resolve: { tsconfigPaths: true },
   build: {

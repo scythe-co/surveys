@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 5174 --strictPort",
+    "pipeline": "uv run python -m surveys.biome.pipeline.preprocess && uv run python -m surveys.biome.pipeline.text_pipeline && uv run python -m surveys.biome.pipeline.signatures && uv run python -m surveys.biome.pipeline.pairs",
     "build": "pnpm typecheck && vite build",
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json"
   },

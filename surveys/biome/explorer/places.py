@@ -1,6 +1,6 @@
 from functools import cache
 
-from biome.pipeline.survey import biomes
+from surveys.biome.pipeline.survey import biomes
 
 MERGED_PLACES = {"end": "end", "nether": "nether", "ocean*": "oceans"}
 PLACE_REALMS = {"end": "end", "nether": "nether", "oceans": "ocean"}

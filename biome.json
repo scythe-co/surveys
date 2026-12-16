@@ -1,7 +1,7 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
   "files": {
-    "includes": ["ui/src/**", "biome/explorer/app/**", "biome/explorer/*.ts"]
+    "includes": ["ui/src/**", "surveys/*/explorer/app/**", "surveys/*/explorer/*.ts"]
   },
   "css": {
     "parser": {
@@ -73,9 +73,9 @@
     {
       "includes": [
         "ui/src/**",
-        "biome/explorer/app/**",
+        "surveys/*/explorer/app/**",
         "!ui/src/shell/**",
-        "!biome/explorer/app/shell.tsx"
+        "!surveys/*/explorer/app/shell.tsx"
       ],
       "plugins": [
         "./lint/no-let.grit",

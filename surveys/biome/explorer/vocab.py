@@ -3,17 +3,17 @@ from collections.abc import Iterable, Mapping
 from functools import cache
 from pathlib import Path
 
-from biome.explorer.frames import column, concepts, ideas, mentions
-from biome.explorer.places import (
+from etl.load import read, read_rows, read_yaml
+from etl.transform import grid_items
+from surveys.biome.explorer.frames import column, concepts, ideas, mentions
+from surveys.biome.explorer.places import (
     MERGED_PLACES,
     PLACE_REALMS,
     place_of_biome,
     surfaces,
 )
-from biome.explorer.shapes import Entry, Labels, Override
-from biome.schema import BIOME_MAP, RAW_RESPONSES
-from etl.load import read, read_rows, read_yaml
-from etl.transform import grid_items
+from surveys.biome.explorer.shapes import Entry, Labels, Override
+from surveys.biome.schema import BIOME_MAP, RAW_RESPONSES
 
 LABELS = Path(__file__).with_name("labels.yaml")
 

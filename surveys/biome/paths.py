@@ -1,7 +1,6 @@
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-BIOME = ROOT / "biome"
+BIOME = Path(__file__).parent
 INPUTS = BIOME / "data/inputs"
 OUTPUTS = BIOME / "data/outputs"
 TEXT = OUTPUTS / "text"

@@ -4,12 +4,12 @@ from typing import TypeVar
 
 import pandas as pd
 
-from biome.explorer.places import place_of_biome
-from biome.pipeline.survey import CHOICES, change_ideas, intents, named_concepts
-from biome.schema import ANSWERS, CHANGES, MENTIONS, NEW_BIOME, RESPONSES
 from etl.load import convert, read
 from etl.text.normalize import SUBSTANTIVE
 from etl.transform import explode_labels
+from surveys.biome.explorer.places import place_of_biome
+from surveys.biome.pipeline.survey import CHOICES, change_ideas, intents, named_concepts
+from surveys.biome.schema import ANSWERS, CHANGES, MENTIONS, NEW_BIOME, RESPONSES
 
 WANTED = "grow"
 VILLAGE = "village"

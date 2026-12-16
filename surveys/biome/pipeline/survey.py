@@ -3,10 +3,10 @@ from functools import cache
 import msgspec
 import pandas as pd
 
-from biome.paths import LEXICON
-from biome.schema import CONCEPTS, IDEAS
 from etl.load import read, read_yaml
 from etl.text.normalize import SUBSTANTIVE
+from surveys.biome.paths import LEXICON
+from surveys.biome.schema import CONCEPTS, IDEAS
 
 CHOICES = ["first_choice", "second_choice", "third_choice"]
 

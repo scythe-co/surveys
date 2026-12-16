@@ -1,11 +1,11 @@
 import json
 from pathlib import Path
 
-from biome.explorer.people import people
-from biome.explorer.shapes import Pair, Signature
-from biome.explorer.vocab import mention_vocab, vocab
-from biome.schema import BIOME_PAIRS, SIGNATURES
 from etl.load import read_rows
+from surveys.biome.explorer.people import people
+from surveys.biome.explorer.shapes import Pair, Signature
+from surveys.biome.explorer.vocab import mention_vocab, vocab
+from surveys.biome.schema import BIOME_PAIRS, SIGNATURES
 
 DATA = Path(__file__).with_name("public") / "data"
 LINK_THRESHOLD = 3.0

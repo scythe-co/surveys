@@ -24,7 +24,7 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
 
-  biome/explorer:
+  surveys/biome/explorer:
     dependencies:
       preact:
         specifier: ^11.3.0

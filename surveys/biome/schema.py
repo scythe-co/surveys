@@ -1,5 +1,5 @@
-from biome.paths import INPUTS, OUTPUTS, TEXT
 from etl.load import Table
+from surveys.biome.paths import INPUTS, OUTPUTS, TEXT
 
 CHANGES = "existing_biome_changes"
 NEW_BIOME = "new_biome"

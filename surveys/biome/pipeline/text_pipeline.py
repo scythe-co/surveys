@@ -5,17 +5,6 @@ from dataclasses import dataclass
 import msgspec
 import pandas as pd
 
-from biome.paths import LEXICON
-from biome.pipeline.survey import intent_groups, substantive
-from biome.schema import (
-    ANSWERS,
-    CHANGES,
-    CONCEPTS,
-    IDEAS,
-    MENTIONS,
-    NEW_BIOME,
-    RESPONSES,
-)
 from etl.load import read, read_yaml, write
 from etl.text.lexicon import (
     Labeler,
@@ -26,6 +15,17 @@ from etl.text.lexicon import (
 )
 from etl.text.normalize import answer_status, normalize
 from etl.text.segment import segment
+from surveys.biome.paths import LEXICON
+from surveys.biome.pipeline.survey import intent_groups, substantive
+from surveys.biome.schema import (
+    ANSWERS,
+    CHANGES,
+    CONCEPTS,
+    IDEAS,
+    MENTIONS,
+    NEW_BIOME,
+    RESPONSES,
+)
 
 FIELDS = [CHANGES, NEW_BIOME]
 INTENT_PRIORITY = ["remove", "less", "dislike", "keep", "add", "more", "change"]

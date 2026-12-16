@@ -1,7 +1,7 @@
-from biome.pipeline.survey import favourites
-from biome.schema import BIOME_MAP, BIOME_PAIRS, RESPONSES
 from etl.load import read, write
 from etl.stats import correspondence, indicators, pairs
+from surveys.biome.pipeline.survey import favourites
+from surveys.biome.schema import BIOME_MAP, BIOME_PAIRS, RESPONSES
 
 MIN_PICKS = 50
 MIN_EXPECTED = 10

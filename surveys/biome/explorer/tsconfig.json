@@ -1,9 +1,9 @@
 {
-  "extends": "../../tsconfig.base.json",
+  "extends": "../../../tsconfig.base.json",
   "compilerOptions": {
     "types": ["vite/client"],
     "paths": {
-      "@/ui/*": ["../../ui/src/*"],
+      "@/ui/*": ["../../../ui/src/*"],
       "@/*": ["./app/*"]
     }
   },

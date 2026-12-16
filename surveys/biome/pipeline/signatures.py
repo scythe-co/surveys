@@ -3,12 +3,12 @@ from collections import Counter, defaultdict
 import msgspec
 import pandas as pd
 
-from biome.paths import LEXICON
-from biome.pipeline.survey import favourites, substantive
-from biome.schema import ANSWERS, RESPONSES, SIGNATURES
 from etl.load import read, read_yaml, write
 from etl.stats import distinctive, indicators
 from etl.text.normalize import normalize, stem, tokenize
+from surveys.biome.paths import LEXICON
+from surveys.biome.pipeline.survey import favourites, substantive
+from surveys.biome.schema import ANSWERS, RESPONSES, SIGNATURES
 
 MIN_FANS = 100
 MIN_PEOPLE = 12
