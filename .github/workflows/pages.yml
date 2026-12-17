@@ -37,9 +37,10 @@ jobs:
       - run: pnpm -r run build
       - name: Collect
         run: |
-          for survey in surveys/*/; do
-            mkdir -p "site/$(basename "$survey")"
-            cp -r "$survey"explorer/dist/. "site/$(basename "$survey")"
+          mkdir site
+          for dist in surveys/*/explorer/dist; do
+            survey=${dist#surveys/}
+            cp -r "$dist" "site/${survey%%/*}"
           done
       - uses: actions/upload-pages-artifact@v5
         with:
