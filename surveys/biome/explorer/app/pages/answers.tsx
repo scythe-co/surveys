@@ -64,7 +64,7 @@ export function AnswersPage({ context: { survey }, view }: PageProps) {
   );
   return (
     <Answers
-      title="Changes"
+      title="Answers"
       id={(person) => person.id}
       people={(person) => person.picks.flatMap((pick) => (pick ? (biomes.get(pick) ?? []) : []))}
       questions={questions}
