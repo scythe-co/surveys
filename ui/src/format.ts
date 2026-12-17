@@ -15,3 +15,7 @@ export function liftTone(value: number | null): "green" | "yellow" | "neutral" {
 export function lift(value: number | null): string {
   return value === null ? "–" : `${value.toFixed(1)}×`;
 }
+
+export function tick(share: number): string {
+  return `${Number((100 * share).toFixed(1))}%`;
+}

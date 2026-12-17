@@ -1,6 +1,6 @@
 import { cumsum, sum } from "d3-array";
 import { countEach, type Entry, fraction, type Sample, type Values } from "@/ui/data/tally";
-import { count, percent } from "@/ui/format";
+import { count, percent, tick } from "@/ui/format";
 import { axes, caption, css, MARGIN, PLOT, useEChart, useWidth } from "@/ui/shell/echart";
 import { Card } from "@/ui/widgets/card";
 import { EVERYONE, Legend, LegendItem } from "./legend";
@@ -80,7 +80,7 @@ function draw(drawn: CurveModel) {
         min: 0,
         max: 1,
         splitNumber: 4,
-        axisLabel: { ...lines.label, formatter: (value: number) => percent(value) },
+        axisLabel: { ...lines.label, formatter: tick },
         splitLine: lines.grid,
       },
       graphic: [caption("Top N →", { right: MARGIN.right, bottom: MARGIN.bottom + 6 })],

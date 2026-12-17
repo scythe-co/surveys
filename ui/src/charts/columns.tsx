@@ -8,7 +8,7 @@ import {
   tally,
   type Values,
 } from "@/ui/data/tally";
-import { count, percent } from "@/ui/format";
+import { count, percent, tick } from "@/ui/format";
 import {
   axes,
   css,
@@ -84,7 +84,7 @@ function draw({ n, columns, average, compared }: ColumnsModel, width: number) {
         min: 0,
         max: ({ max }: { max: number }) => (max > NEARLY_ALL ? 1 : null),
         splitNumber: 4,
-        axisLabel: { ...lines.label, formatter: (value: number) => percent(value) },
+        axisLabel: { ...lines.label, formatter: tick },
         splitLine: lines.grid,
       },
       series: [

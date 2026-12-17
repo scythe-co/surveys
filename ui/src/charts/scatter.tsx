@@ -1,6 +1,6 @@
 import { scaleSqrt } from "d3-scale";
 import { type Entry, type Sample, type Tally, tally, type Values } from "@/ui/data/tally";
-import { percent } from "@/ui/format";
+import { tick } from "@/ui/format";
 import {
   caption,
   css,
@@ -72,7 +72,7 @@ const valueAxis = (ticks: number[], max: number) => ({
   axisTick: { show: false, customValues: ticks.map(Math.sqrt) },
   axisLabel: {
     customValues: ticks.map(Math.sqrt),
-    formatter: (value: number) => percent(value * value),
+    formatter: (value: number) => tick(value * value),
     color: css("--color-ink-secondary"),
     fontFamily: css("--font-sans"),
     fontSize: 11,
