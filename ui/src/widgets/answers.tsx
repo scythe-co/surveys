@@ -76,44 +76,44 @@ const scramble = (id: string): number =>
     0x811c9dc5,
   ) >>> 0;
 
-interface AnswersState<Row> {
-  question: Question<Row>;
+interface AnswersState {
+  question: string;
   query: string;
   page: number;
-  checked: ReadonlyMap<Facet, ReadonlySet<string>>;
-  opened: ReadonlySet<Facet>;
-  finds: ReadonlyMap<Facet, string>;
+  checked: Checked;
+  opened: ReadonlySet<string>;
+  finds: ReadonlyMap<string, string>;
   expanded: ReadonlySet<string>;
 }
 
+type Checked = ReadonlyMap<string, ReadonlySet<string>>;
+
 const noValues: ReadonlySet<string> = new Set();
 
-type Update<Row> = (state: AnswersState<Row>) => AnswersState<Row>;
+type Update = (state: AnswersState) => AnswersState;
 
 const flip =
-  <Row,>(facet: Facet, value: string): Update<Row> =>
+  (facet: Facet, value: string): Update =>
   (state) => ({
     ...state,
     checked: new Map([
       ...state.checked,
-      [facet, toggled(state.checked.get(facet) ?? noValues, value)],
+      [facet.key, toggled(chosenIn(state.checked, facet), value)],
     ]),
     page: 0,
   });
 
 const clear =
-  <Row,>(facets: readonly Facet[]): Update<Row> =>
+  (facets: readonly Facet[]): Update =>
   (state) => ({
     ...state,
-    checked: new Map([...state.checked].filter(([facet]) => !facets.includes(facet))),
+    checked: new Map([...state.checked].filter(([key]) => !facets.some((f) => f.key === key))),
     page: 0,
   });
 
-type SetAnswers<Row> = Dispatch<StateUpdater<AnswersState<Row>>>;
+type SetAnswers = Dispatch<StateUpdater<AnswersState>>;
 
-type Checked = ReadonlyMap<Facet, ReadonlySet<string>>;
-
-const chosenIn = (checked: Checked, facet: Facet) => checked.get(facet) ?? noValues;
+const chosenIn = (checked: Checked, facet: Facet) => checked.get(facet.key) ?? noValues;
 
 const holds = (checked: Checked, item: Item, among: readonly Facet[], skip?: Facet) =>
   among.every(
@@ -324,16 +324,16 @@ function FacetSection<Row>({
 }: {
   facet: Facet;
   pool: Answer<Row>[];
-  state: AnswersState<Row>;
-  change: SetAnswers<Row>;
+  state: AnswersState;
+  change: SetAnswers;
 }) {
   const found = counts(state.checked, pool, facet);
   const values = chosenIn(state.checked, facet);
   const ranked = facet.entries
     .filter((entry) => found.get(entry.value) || values.has(entry.value))
     .toSorted((a, b) => (found.get(b.value) ?? 0) - (found.get(a.value) ?? 0));
-  const open = state.opened.has(facet);
-  const find = open ? (state.finds.get(facet) ?? "") : "";
+  const open = state.opened.has(facet.key);
+  const find = open ? (state.finds.get(facet.key) ?? "") : "";
   const visible = ranked.filter((entry, i) =>
     open ? entry.label.toLowerCase().includes(find) : i < SHORT || values.has(entry.value),
   );
@@ -347,7 +347,10 @@ function FacetSection<Row>({
         searchable={open && ranked.length > style.SEARCHABLE}
         flip={(value) => change(flip(facet, value))}
         find={(text) =>
-          change((current) => ({ ...current, finds: new Map([...current.finds, [facet, text]]) }))
+          change((current) => ({
+            ...current,
+            finds: new Map([...current.finds, [facet.key, text]]),
+          }))
         }
         count={(value) => found.get(value) ?? 0}
         message="None"
@@ -357,7 +360,7 @@ function FacetSection<Row>({
         class={tw`self-start`}
         hidden={ranked.length <= SHORT}
         onClick={() =>
-          change((current) => ({ ...current, opened: toggled(current.opened, facet) }))
+          change((current) => ({ ...current, opened: toggled(current.opened, facet.key) }))
         }
       >
         {open ? "Less" : `More (${ranked.length - SHORT})`}
@@ -367,15 +370,16 @@ function FacetSection<Row>({
 }
 
 function FilterAside<Row>({
+  facets,
   pool,
   state,
   change,
 }: {
+  facets: readonly Facet[];
   pool: Answer<Row>[];
-  state: AnswersState<Row>;
-  change: SetAnswers<Row>;
+  state: AnswersState;
+  change: SetAnswers;
 }) {
-  const { facets } = state.question;
   return (
     <VStack
       as="aside"
@@ -407,8 +411,8 @@ function Results<Row>({
   card,
 }: {
   found: Answer<Row>[];
-  state: AnswersState<Row>;
-  change: SetAnswers<Row>;
+  state: AnswersState;
+  change: SetAnswers;
   card: (answer: Answer<Row>) => ComponentChild;
 }) {
   const pages = Math.max(1, Math.ceil(found.length / PAGE));
@@ -427,7 +431,7 @@ function Results<Row>({
       {found.length ? (
         <Masonry
           bricks={shown.map((answer) => ({
-            key: `${state.question.label} ${answer.id}`,
+            key: `${answer.question.label} ${answer.id}`,
             node: card(answer),
           }))}
           column={COLUMN}
@@ -449,8 +453,8 @@ export function Answers<Row>({
   data: { rows },
 }: AnswersOptions<Row> & { data: AnswersData<Row> }) {
   const [firstQuestion] = questions;
-  const [state, change] = useRemembered<AnswersState<Row>>(title, {
-    question: firstQuestion,
+  const [state, change] = useRemembered<AnswersState>(title, {
+    question: firstQuestion.label,
     query: "",
     page: 0,
     checked: new Map(),
@@ -458,7 +462,8 @@ export function Answers<Row>({
     finds: new Map(),
     expanded: new Set(),
   });
-  const { question, query } = state;
+  const { query } = state;
+  const question = questions.find((q) => q.label === state.question) ?? firstQuestion;
   const needle = query.trim().toLowerCase();
   const base = answersOf(rows, id, question).filter((answer) => answer.search.includes(needle));
   const found = base.filter((answer) => fits(state.checked, answer));
@@ -469,9 +474,9 @@ export function Answers<Row>({
       wide
       actions={
         <Choice
-          options={questions.map((q) => ({ value: q, label: q.label }))}
-          current={question}
-          pick={(q) => change((current) => ({ ...current, question: q, page: 0 }))}
+          options={questions.map((q) => ({ value: q.label, label: q.label }))}
+          current={question.label}
+          pick={(label) => change((current) => ({ ...current, question: label, page: 0 }))}
           size="sm"
           label="Question"
         />
@@ -491,7 +496,7 @@ export function Answers<Row>({
       <div
         class={tw`grid grid-cols-[220px_minmax(0,1fr)] items-start gap-section has-[>aside[hidden]]:grid-cols-[minmax(0,1fr)] max-split:grid-cols-[minmax(0,1fr)]`}
       >
-        <FilterAside pool={base} state={state} change={change} />
+        <FilterAside facets={question.facets} pool={base} state={state} change={change} />
         <div>
           <Results
             found={found}
