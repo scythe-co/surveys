@@ -89,9 +89,9 @@ export function ChangesPage(page: PageProps) {
       <Scatter
         title="Picks vs changes"
         entries={vocab.place}
-        x={{ label: "Favourite", values: (person: Person) => person.loves }}
+        x={{ label: "Picks", values: (person: Person) => person.loves }}
         y={{
-          label: "Biomes",
+          label: "Changes",
           values: (person: Person) => person.asks,
           among: k.answeredChanges.keep,
         }}
