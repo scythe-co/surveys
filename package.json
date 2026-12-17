@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "pnpm -r typecheck && prettier --check \"**/*.{ts,tsx}\" && biome check && knip",
+    "check": "pnpm -r run typecheck && prettier --check \"**/*.{ts,tsx}\" && biome check && knip",
     "format": "prettier --write \"**/*.{ts,tsx}\" && biome check --write"
   },
   "devDependencies": {
